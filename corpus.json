@@ -1,0 +1,11 @@
+{
+  "path": "vietnam/national/caselaw",
+  "name": "Vietnam: case law",
+  "language": "vi",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "vn/national/caselaw",
+  "coverage": "1,615 precedents (án lệ) of the Council of Judges of the Supreme People's Court and precedent-source judgments of Vietnamese courts, as published on anle.toaan.gov.vn, one file and one commit each, dated the day of adoption or judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the texts are reused under are in LICENSE."
+}
